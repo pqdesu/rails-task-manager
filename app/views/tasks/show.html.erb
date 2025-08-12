@@ -1,0 +1,11 @@
+<h1>Your task details</h1>
+<div class="m-5 bg-secondary">
+  <p><%= @task.details %></p>
+</div>
+<p class="m-5"><%= @task.title %></p>
+<%= link_to task_path(@task), data: { turbo_method: :delete, turbo_confirm: "Delete #{@task.title}?" }, class: 'btn btn-secondary' do %>
+<i class="fa-solid fa-circle-xmark"></i>
+<% end %>
+<p><%= link_to 'BACK', tasks_path %></p>
+<%= link_to 'Edit a Task', edit_task_path, class: "btn btn-secondary" %>
+
